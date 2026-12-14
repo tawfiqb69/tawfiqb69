@@ -98,27 +98,89 @@ const tawfiq = {
 
 ## Featured Projects
 
-Four deployed applications. Each one links to a live demo and its source code.
+Four deployed full-stack applications. Each project includes a live demo and source code.
 
 <table width="100%">
 <tr>
 <td valign="top">
-<h3><a href="https://studiospace-client-beta.vercel.app">StudioSpace</a></h3>
-<p><strong>A full-stack creative studio discovery and booking platform.</strong></p>
-<ul>
-<li>Browse studios across five categories</li>
-<li>Email/password and Google authentication</li>
-<li>Create, update, and delete studio listings</li>
-<li>Studio galleries, amenities, and reviews</li>
-<li>Booking management with booking-conflict prevention</li>
-<li>Personalized user dashboard</li>
-<li>Light and dark theme support</li>
-</ul>
-<p><code>Next.js</code> <code>React</code> <code>JavaScript</code> <code>Tailwind CSS</code> <code>Node.js</code> <code>Express.js</code> <code>MongoDB</code> <code>Better Auth</code> <code>JWT</code></p>
+
+### <a href="https://fix-mate-client-tawny.vercel.app">FixMate</a>
+
+**A full-stack home appliance and device repair booking platform connecting customers with trusted technicians.**
+
+- Three dedicated roles: Customer, Technician, and Admin
+- Role-based dashboards and access control
+- Browse repair services and book appointments
+- Booking management with status tracking
+- Technician job management and workflow
+- Stripe Checkout with payment verification and webhook integration
+- Admin dashboard for managing users, technicians, and services
+- Secure authentication and protected API endpoints
+
+**Tech Stack:** `Next.js` `React` `JavaScript` `Tailwind CSS` `Node.js` `Express.js` `MongoDB` `Better Auth` `JWT` `Stripe`
+
+<p>
+<a href="https://fix-mate-client-tawny.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-0969DA?style=flat-square" alt="FixMate live demo"/></a>
+<a href="https://github.com/tawfiqb69/FixMate-client"><img src="https://img.shields.io/badge/Client_Source-57606A?style=flat-square" alt="FixMate client source"/></a>
+<a href="https://github.com/tawfiqb69/FixMate-server"><img src="https://img.shields.io/badge/Server_Source-57606A?style=flat-square" alt="FixMate server source"/></a>
+</p>
+
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td valign="top">
+
+### <a href="https://unirequest-portal-client-team.vercel.app">UniRequest</a>
+
+**A collaborative university request and approval portal that digitizes student request submissions, reviews, and administrative workflows.**
+
+- Three dedicated roles: Student, Reviewer, and Admin
+- Online student request submission with document uploads
+- Request tracking with real-time status updates
+- Reviewer workflow for reviewing, approving, or rejecting requests
+- Review remarks and request history
+- Role-based access control and protected APIs
+- Admin dashboard for overseeing users and requests
+- Cloudinary integration for document management
+
+**Tech Stack:** `Next.js` `React` `JavaScript` `Tailwind CSS` `Node.js` `Express.js` `MongoDB` `Better Auth` `JWT` `Cloudinary`
+
+<p>
+<a href="https://unirequest-portal-client-team.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-0969DA?style=flat-square" alt="UniRequest live demo"/></a>
+<a href="https://github.com/tawfiqb69/unirequest-portal-client-team"><img src="https://img.shields.io/badge/Client_Source-57606A?style=flat-square" alt="UniRequest client source"/></a>
+<a href="https://github.com/tawfiqb69/unirequest-portal-server-team"><img src="https://img.shields.io/badge/Server_Source-57606A?style=flat-square" alt="UniRequest server source"/></a>
+</p>
+
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td valign="top">
+
+### <a href="https://studiospace-client-beta.vercel.app">StudioSpace</a>
+
+**A full-stack creative studio discovery and booking platform.**
+
+- Browse studios across five categories
+- Email/password and Google authentication
+- Create, update, and delete studio listings
+- Studio galleries, amenities, and reviews
+- Booking management with booking-conflict prevention
+- Personalized user dashboard
+- Light and dark theme support
+
+**Tech Stack:** `Next.js` `React` `JavaScript` `Tailwind CSS` `Node.js` `Express.js` `MongoDB` `Better Auth` `JWT`
+
 <p>
 <a href="https://studiospace-client-beta.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-0969DA?style=flat-square" alt="StudioSpace live demo"/></a>
-<a href="https://github.com/tawfiqb69/studiospace-client"><img src="https://img.shields.io/badge/Source_Code-57606A?style=flat-square" alt="StudioSpace source code on GitHub"/></a>
+<a href="https://github.com/tawfiqb69/studiospace-client"><img src="https://img.shields.io/badge/Source_Code-57606A?style=flat-square" alt="StudioSpace source code"/></a>
 </p>
+
 </td>
 </tr>
 </table>
@@ -126,48 +188,20 @@ Four deployed applications. Each one links to a live demo and its source code.
 <table width="100%">
 <tr>
 <td valign="top">
-<h3><a href="https://b14-a07-bajar-dor.vercel.app/">Bazar-Dor</a></h3>
-<p><strong>A full-stack platform that helps Bangladeshi users compare daily essential product prices across different markets.</strong></p>
-<ul>
-<li>Compare daily essential product prices</li>
-<li>Explore products and market information</li>
-<li>Responsive interface for different devices</li>
-</ul>
+
+### <a href="https://b14-a07-bajar-dor.vercel.app/">Bazar-Dor</a>
+
+**A full-stack platform that helps Bangladeshi users compare daily essential product prices across different markets.**
+
+- Compare daily essential product prices
+- Explore products and market information
+- Responsive interface for different devices
+
 <p>
 <a href="https://b14-a07-bajar-dor.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-0969DA?style=flat-square" alt="Bazar-Dor live demo"/></a>
-<a href="https://github.com/tawfiqb69/b14-a07-bajar-dor"><img src="https://img.shields.io/badge/Source_Code-57606A?style=flat-square" alt="Bazar-Dor source code on GitHub"/></a>
+<a href="https://github.com/tawfiqb69/b14-a07-bajar-dor"><img src="https://img.shields.io/badge/Source_Code-57606A?style=flat-square" alt="Bazar-Dor source code"/></a>
 </p>
-</td>
-</tr>
-</table>
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://wanderlust-client-lac.vercel.app">Wanderlust</a></h3>
-<p><strong>A travel-focused web application for exploring destinations.</strong></p>
-<ul>
-<li>Travel-oriented user experience</li>
-<li>Responsive web interface</li>
-</ul>
-<p>
-<a href="https://wanderlust-client-lac.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-0969DA?style=flat-square" alt="Wanderlust live demo"/></a>
-<a href="https://github.com/tawfiqb69/wanderlust-client"><img src="https://img.shields.io/badge/Source_Code-57606A?style=flat-square" alt="Wanderlust source code on GitHub"/></a>
-</p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://tawfiqs-fit-log.vercel.app">FitLog</a></h3>
-<p><strong>A workout planning and tracking application.</strong></p>
-<ul>
-<li>Browse workout exercises</li>
-<li>Create personal workout plans</li>
-<li>Save favorite workouts</li>
-<li>Track workout progress</li>
-</ul>
-<p>
-<a href="https://tawfiqs-fit-log.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-0969DA?style=flat-square" alt="FitLog live demo"/></a>
-<a href="https://github.com/tawfiqb69/B14-A6-Fit-Log"><img src="https://img.shields.io/badge/Source_Code-57606A?style=flat-square" alt="FitLog source code on GitHub"/></a>
-</p>
 </td>
 </tr>
 </table>
